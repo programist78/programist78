@@ -6,6 +6,7 @@ Outside work, I build my own products and actively contribute to open source.
 
 ## Selected Projects
 
+- **[Faraway](https://github.com/programist78/Faraway)** — A macOS menu bar app for regular eye and movement breaks.
 - **[Maworo](https://maworo.com/)** — AI-assisted order processing for food wholesalers.
 - **[Naitly](https://apps.apple.com/us/app/naitly-ai-language-tutor/id6743757326)** — A voice-based AI tutor for practicing spoken English.
 - **[Nuria](https://apps.apple.com/us/app/nuria-calorie-counter/id6754872414)** — An iOS nutrition tracker with photo-based meal logging.
