@@ -10,4 +10,4 @@ Outside work, I build my own products and actively contribute to open source.
 - **[Maworo](https://maworo.com/)** — AI-assisted order processing for food wholesalers.
 - **[Naitly](https://apps.apple.com/us/app/naitly-ai-language-tutor/id6743757326)** — A voice-based AI tutor for practicing spoken English.
 - **[Nuria](https://apps.apple.com/us/app/nuria-calorie-counter/id6754872414)** — An iOS nutrition tracker with photo-based meal logging.
-- **[Mornix](https://apps.apple.com/us/app/mornix-alarm-clock-to-wake-up/id6768764335)** — An alarm that keeps ringing until you complete a wake-up task.
+- **[Mornix](https://apps.apple.com/us/app/mornix-alarm-clock-to-wake-up/id6768764335)** — An alarm that keeps ringing until you complete a wake-up task. · [Source](https://github.com/programist78/mornix-open-source)
